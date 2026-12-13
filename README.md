@@ -35,7 +35,7 @@
 ## ⚡ Who Am I
 
 I'm **Tejus** — an aspiring software developer from India focused on building real products.  
-I work across the full stack (React / TypeScript → Node.js / Firebase) and am currently expanding into **Solana**, **AI/ML**, and **Blockchain**.
+I work across the full stack (React / TypeScript → Node.js / Firebase) and am currently expanding into **Solana**,**Blockchain**.
 
 - 🔭 Currently building: **full-stack web apps + Web3 projects**
 - 🌱 Exploring: **Solana development & machine learning**
